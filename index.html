@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>MEGA RAMP: 100 LEVELS</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="game"></div>
+<div id="menu" class="panel"><div class="eyebrow">EXTREME STUNT CHALLENGE</div><h1>MEGA RAMP <span>100 LEVELS</span></h1><p>One car. One hundred impossible-looking courses. Keep your wheels on the ramp.</p><div class="menurow"><button id="play">PLAY</button><button id="levels">LEVEL SELECT</button><button id="garage">GARAGE</button></div><div id="levelgrid" class="hidden"></div><div id="garagebox" class="hidden">SPORTS CAR <span>•</span> Color: <button id="paint">CHANGE PAINT</button></div><small>WASD / ARROWS · SPACE HANDBRAKE · R RESTART · C CAMERA</small></div>
+<div id="hud" class="hidden"><div class="hudtop"><b id="level">LEVEL 1 / 100</b><span id="deaths">CRASHES 0</span><span id="checkpoint">CHECKPOINT —</span><button id="pause">Ⅱ</button></div><div class="speed"><strong id="speed">0</strong><small>KM/H</small></div><div class="progress"><div id="progressbar"></div></div><div id="mobile"><button data-key="left">◀</button><button data-key="right">▶</button><button data-key="brake">BRAKE</button><button data-key="gas">GAS</button><button data-key="hand">HANDBRAKE</button></div></div>
+<div id="result" class="panel hidden"><h2 id="resulttitle">LEVEL COMPLETE</h2><p id="resulttext"></p><button id="next">NEXT LEVEL</button><button id="retry">RETRY</button></div>
+<div id="toast"></div>
+<script type="module" src="game.js"></script></body></html>
